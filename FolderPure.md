@@ -82,6 +82,34 @@ Folder<String> root = new FolderPure<>(
         new ArrayList<Folder<String>>() {{
             add(child);
         }});
+
+root.travel(folder -> {
+    System.out.println("Full Name: " + folder.fullName()); 
+    System.out.println("Short Name: " + folder.shortName());
+    System.out.println("Files:");
+    folder.files().forEach(file -> System.out.println("\t" + file));
+    System.out.println("Children:");
+    folder.children().forEach(child -> System.out.println("\t" + child.shortName()));
+    System.out.println();
+});
+```
+
+```
+Outputs:
+
+Full Name: /
+Short Name: /
+Files:
+    file1.png
+    file2.png
+Children:
+    music
+
+Full Name: /music
+Short Name: music
+Files:
+    musicA.mp3
+Children:
 ```
 
 ## Links
