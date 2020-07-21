@@ -48,7 +48,45 @@ Folder<String> folders = new FolderRawText(
                 "/root124",
                 "/root1.png",
                 "/root2.png",
-                "/root3.png");
+                "/music/a.mp3",
+                "/music/b.mp3",
+                "/doc/table.xlsx",);
+folders.travel(folder -> {
+    System.out.println("Full Name: " + folder.fullName()); 
+    System.out.println("Short Name: " + folder.shortName());
+    System.out.println("Files:");
+    folder.files().forEach(file -> System.out.println("\t" + file));
+    System.out.println("Children:");
+    folder.children().forEach(child -> System.out.println("\t" + child.shortName()));
+    System.out.println();
+});
+```
+
+```
+Outputs:
+
+Full Name: /
+Short Name: /
+Files:
+    root124
+    root1.png
+    root2.png
+Children:
+    doc
+    music
+
+Full Name: /doc
+Short Name: doc
+Files:
+    table.xlsx
+Children:
+
+Full Name: /music
+Short Name: music
+Files:
+    a.mp3
+    b.mp3
+Children:
 ```
 
 ## Links
