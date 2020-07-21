@@ -1,6 +1,7 @@
 # PreparedFoldersMapText
 ```java
-PreparedFoldersMapText - Prepares raw data to map [key, value]: [folder name, instance of Folder with list of files of this folder].
+PreparedFoldersMapText - Prepares raw data to map 
+[key, value]: [folder name, instance of Folder with list of files of this folder].
 ```
 
 ## Constructors
