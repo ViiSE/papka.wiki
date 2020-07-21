@@ -33,7 +33,7 @@ List<Folder<T>> children - list of children.
 public FolderPure(Name name, List<T> files)
 
 
-Name name - name folder;
+Name name - name folder (default - NamePure);
 List<T> files - list of files.
 ```
 
@@ -41,7 +41,7 @@ List<T> files - list of files.
 public FolderPure(Name name, T... files)
 
 
-Name name - name folder;
+Name name - name folder (default - NamePure);
 T... files - save varargs files.
 ```
 
@@ -49,7 +49,7 @@ T... files - save varargs files.
 public FolderPure(Name name, List<T> files, Folder<T>... children)
 
 
-Name name - name folder;
+Name name - name folder (default - NamePure);
 List<T> files - list of files;
 T... children - save varargs children.
 ```
@@ -59,7 +59,7 @@ T... children - save varargs children.
 public FolderPure(Name name, List<T> files, List<Folder<T>> children)
 
 
-Name name - name folder;
+Name name - name folder (default - NamePure);
 List<T> files - list of files;
 List<Folder<T>> children - list of children.
 ```
