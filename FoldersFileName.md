@@ -5,7 +5,7 @@ FoldersFileName - implementation which return list of folders name from full fil
 
 ## Constructors
 ```java
-No constructors
+No constructors.
 ```
 
 ## Example
@@ -17,6 +17,7 @@ folders.foreach(System.out::println);
 ```
 ```
 Output:
+
 /
 music
 classic
