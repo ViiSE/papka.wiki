@@ -1,87 +1,54 @@
 # FolderRawText
 ```java
-FolderRawText - main implementation of interface Folder<T>.
+FolderRawText - implementation to create a folder from a raw list of files (raw full filename list).
 ```
 
 ## Constructors
 ```java
-public FolderPure(String fullName, List<T> files)
+public FolderRawText(List<String> rawFiles)
 
 
-String fullName - full name folder;
-List<T> files - list of files.
+List<String> rawFiles - list of full file names.
 ```
 
 ```java
-public FolderPure(String fullName, T... files)
+public FolderRawText(String... rawFiles)
 
 
-String fullName - full name folder;
-T... files - save varargs files.
+String... rawFiles - save varargs of full file names.
 ```
 
 ```java
-public FolderPure(String fullName, List<T> files, List<Folder<T>> children)
+public FolderRawText(Name name, String... rawFiles)
 
 
-String fullName - full name folder;
-List<T> files - list of files;
-List<Folder<T>> children - list of children.
+Name name - folder name;
+String... rawFiles - save varargs full file names.
 ```
 
 ```java
-public FolderPure(Name name, List<T> files)
+public FolderRawText(Name name, List<String> rawFiles)
 
 
-Name name - name folder;
-List<T> files - list of files.
+Name name - folder name;
+List<String> rawFiles - list of full file names.
 ```
 
 ```java
-public FolderPure(Name name, T... files)
+public FolderRawText(Name name, TreeFolder<String> trFolder)
 
 
-Name name - name folder;
-T... files - save varargs files.
-```
-
-```java
-public FolderPure(Name name, List<T> files, Folder<T>... children)
-
-
-Name name - name folder;
-List<T> files - list of files;
-T... children - save varargs children.
-```
-
-
-```java
-public FolderPure(Name name, List<T> files, List<Folder<T>> children)
-
-
-Name name - name folder;
-List<T> files - list of files;
-List<Folder<T>> children - list of children.
+Name name - folder name;
+TreeFolder<String> trFolder - for building tree folder from full file names.
 ```
 
 ## Example
 ```java
-List<String> rootFiles = new ArrayList<String>() {{
-            add("file1.png");
-            add("file2.png");
-        }};
-
-Folder<String> child = new FolderPure<>(
-        "/music",
-        new ArrayList<String>() {{
-            add("musicA.mp3"); }});
-
-Folder<String> root = new FolderPure<>(
-        new NameFolderRoot(),
-        rootFiles,
-        new ArrayList<Folder<String>>() {{
-            add(child);
-        }});
+Folder<String> folders = new FolderRawText(
+                "/root124",
+                "/root1.png",
+                "/root2.png",
+                "/root3.png");
 ```
 
 ## Links
