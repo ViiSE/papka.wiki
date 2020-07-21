@@ -30,7 +30,7 @@ List<String> rawFiles = new ArrayList<>();
         rawFiles.add("/folder1/file2.txt");
         rawFiles.add("/folder2/file1.txt");
 
-PreparedFolders<Map<String, List<String>>> = new PreparedFoldersMapRaw(rawFiles);
+PreparedFolders<Map<String, List<String>>> prepFolders = new PreparedFoldersMapRaw(rawFiles);
 
 Map<String, List<String>> mapRaw = prepFolders.preparation();
 mapRaw.forEach((fullFolderName, prepFiles) -> {
