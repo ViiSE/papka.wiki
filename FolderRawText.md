@@ -91,5 +91,7 @@ Children:
 
 ## Links
 [Folder](https://github.com/ViiSE/papka/wiki/Folder) - implementable interface.
+
 [TreeFolder](https://github.com/ViiSE/papka/wiki/TreeFolder) - interface for build a folder tree.
+
 [Name](https://github.com/ViiSE/papka/wiki/Name) - name interface.
