@@ -52,7 +52,7 @@ files.forEach(System.out::println);
 ```
 
 ```
-Outputs:
+Output:
 
 child2.txt
 child2.png
