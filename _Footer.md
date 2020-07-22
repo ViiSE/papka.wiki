@@ -1,0 +1,1 @@
+[Home](https://www.github.com/ViiSE/papka/wiki/Home)
