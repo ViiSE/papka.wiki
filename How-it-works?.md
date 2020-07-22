@@ -1,5 +1,5 @@
 # How it works?
-To understand how Papka is works, let's look at an example.
+To understand how Papka works, let's look at an example.
 We have raw files list like this:
 
 <pre>
