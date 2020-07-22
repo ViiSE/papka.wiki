@@ -57,4 +57,4 @@ Output:
 ## Links
 [PreparedFolders](https://github.com/ViiSE/papka/wiki/PreparedFolders) - implementable interface.
 
-[FoldersFileName](https://github.com/ViiSE/papka/wiki/FoldersFileName) - default value constructor for [`FoldersFile`](https://www.github.com/viise/papka/FoldersFile).
+[FoldersFileName](https://github.com/ViiSE/papka/wiki/FoldersFileName) - default value constructor.
