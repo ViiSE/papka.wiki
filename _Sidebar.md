@@ -18,4 +18,4 @@
     * [FilterFiles](https://github.com/viise/papka/wiki/FilterFiles)
     * [FilterFilesRaw](https://github.com/viise/papka/wiki/FilterFilesRaw)
     * [FilterFilesUniqueNormalize](https://github.com/viise/papka/wiki/FilterFilesUniqueNormalize)
-    * [TreeFolderPure](https://github.com/viise/papka/wiki/FilterFolders)
+    * [FilterFolders](https://github.com/viise/papka/wiki/FilterFolders)
