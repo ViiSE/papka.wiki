@@ -50,3 +50,5 @@ Output:
 
 ## Links
 [PreparedFolders](https://github.com/ViiSE/papka/wiki/PreparedFolders) - implementable interface.
+
+[PreparedFoldersMapRaw](https://github.com/ViiSE/papka/wiki/PreparedFoldersMapRaw) - default value constructor.
