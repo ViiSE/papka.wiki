@@ -92,6 +92,6 @@ Children:
 ## Links
 [Folder](https://github.com/ViiSE/papka/wiki/Folder) - implementable interface.
 
-[TreeFolder](https://github.com/ViiSE/papka/wiki/TreeFolder) - interface for build a folder tree.
+[TreeFolderPure](https://github.com/ViiSE/papka/wiki/TreeFolderPure) - default value constructor.
 
-[Name](https://github.com/ViiSE/papka/wiki/Name) - name interface.
+[NameFolderRoot](https://github.com/ViiSE/papka/wiki/NameFolderRoot) - default value constructor.
