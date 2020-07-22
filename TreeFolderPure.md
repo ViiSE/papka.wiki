@@ -43,6 +43,8 @@ root.travel(folder -> {
     folder.files().forEach(file -> System.out.println("\t" + file));
 });
 ```
+
+```
 Output:
 
 /
