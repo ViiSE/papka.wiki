@@ -22,7 +22,7 @@ String... rawFiles - save varargs of full file names.
 public FolderRawText(Name name, String... rawFiles)
 
 
-Name name - folder name;
+Name name - folder name (default NameFolderRoot);
 String... rawFiles - save varargs full file names.
 ```
 
@@ -30,7 +30,7 @@ String... rawFiles - save varargs full file names.
 public FolderRawText(Name name, List<String> rawFiles)
 
 
-Name name - folder name;
+Name name - folder name (default NameFolderRoot);
 List<String> rawFiles - list of full file names.
 ```
 
@@ -38,8 +38,8 @@ List<String> rawFiles - list of full file names.
 public FolderRawText(Name name, TreeFolder<String> trFolder)
 
 
-Name name - folder name;
-TreeFolder<String> trFolder - for building tree folder from full file names.
+Name name - folder name (default NameFolderRoot);
+TreeFolder<String> trFolder - for building tree folder from full file names (default TreeFolderPure).
 ```
 
 ## Example
@@ -91,3 +91,5 @@ Children:
 
 ## Links
 [Folder](https://github.com/ViiSE/papka/wiki/Folder) - implementable interface.
+[TreeFolder](https://github.com/ViiSE/papka/wiki/TreeFolder) - interface for build a folder tree.
+[Name](https://github.com/ViiSE/papka/wiki/Name) - name interface.
