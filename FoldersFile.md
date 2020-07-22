@@ -7,7 +7,7 @@ public interface FoldersFile<T, V> {
 ```
 ### Methods
 ```java 
-List<T> folders() - return list of file folders.
+List<T> folders(V file) - return list of file folders.
 ```
 
 ## Implementations
