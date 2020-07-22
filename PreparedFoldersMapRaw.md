@@ -1,6 +1,6 @@
 # PreparedFoldersMapRaw
 ```java
-PreparedFoldersMapRaw - Prepares raw data to map [key, value]: [folder name, list of files of this folder].
+PreparedFoldersMapRaw - prepares raw data to map [key, value]: [folder name, list of files of this folder].
 ```
 
 ## Constructors
@@ -18,7 +18,7 @@ FoldersFile<String, String> foldersFile - folders name of file (default - Folder
 List<String> rawFiles - list of raw files (file is full filename).
 ```
 
-## ExampleFolder
+## Example
 ```java
 List<String> rawFiles = new ArrayList<>();
         rawFiles.add("/file1.txt");
