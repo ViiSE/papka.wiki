@@ -114,3 +114,5 @@ Children:
 
 ## Links
 [Folder](https://github.com/ViiSE/papka/wiki/Folder) - implementable interface.
+
+[NamePure](https://github.com/ViiSE/papka/wiki/NamePure) - default value constructor.
