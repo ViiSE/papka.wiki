@@ -15,3 +15,7 @@
   * [TreeFolder](https://github.com/viise/papka/wiki/TreeFolder)
     * [TreeFolderPure](https://github.com/viise/papka/wiki/TreeFolderPure)
   * [Filter](https://github.com/viise/papka/wiki/Filter)
+    * [FilterFiles](https://github.com/viise/papka/wiki/FilterFiles)
+    * [FilterFilesRaw](https://github.com/viise/papka/wiki/FilterFilesRaw)
+    * [FilterFilesUniqueNormalize](https://github.com/viise/papka/wiki/FilterFilesUniqueNormalize)
+    * [TreeFolderPure](https://github.com/viise/papka/wiki/FilterFolders)
