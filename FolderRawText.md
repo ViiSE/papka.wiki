@@ -63,7 +63,7 @@ folders.travel(folder -> {
 ```
 
 ```
-Outputs:
+Output:
 
 Full Name: /
 Short Name: /
