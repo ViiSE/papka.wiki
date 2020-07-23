@@ -26,5 +26,8 @@ FindFilesByFolderNameRegex<T> - find files belonging to a folder by its name.
 ```java
 FindFilesByRegex - find raw files in folder by regex.
 ```
+```java
+FindUniqueByList - find unique from list of files.
+```
 ## Description
 The Find interface searches for both files and folders. If search did not return any result, it throws [`NotFoundException`](https://github.com/viise/papka/wiki/NotFoundException).
