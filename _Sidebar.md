@@ -32,3 +32,5 @@
     * [FindFolderChildByShortName](https://github.com/viise/papka/wiki/FindFolderChildByShortName)
   * [FindFolders](https://github.com/viise/papka/wiki/FindFolders)
     * [FindFoldersByRegex](https://github.com/viise/papka/wiki/FindFoldersByRegex)
+  * Exceptions
+    * [NotFoundException](https://github.com/viise/papka/wiki/NotFoundException)
