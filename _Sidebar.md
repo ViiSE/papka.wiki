@@ -25,3 +25,7 @@
     * [FindDuplicatesByList](https://github.com/viise/papka/wiki/FindDuplicatesByList)
     * [FindFilesByFolderNameRegex](https://github.com/viise/papka/wiki/FindFilesByFolderNameRegex)
     * [FindFilesByRegex](https://github.com/viise/papka/wiki/FindFilesByRegex)
+  * [FindFolder](https://github.com/viise/papka/wiki/FindFolder)
+    * [FindFolderByFullName](https://github.com/viise/papka/wiki/FindFolderByFullName)
+    * [FindFolderByShortName](https://github.com/viise/papka/wiki/FindFolderByShortName)
+    * [FindFolderChildByShortName](https://github.com/viise/papka/wiki/FindFolderChildByShortName)
