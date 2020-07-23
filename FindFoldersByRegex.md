@@ -60,4 +60,4 @@ music
 ```
 
 ## Links
-[FindFolder](https://github.com/ViiSE/papka/wiki/FindFolder) - implementable interface.
+[FindFolders](https://github.com/ViiSE/papka/wiki/FindFolders) - implementable interface.
