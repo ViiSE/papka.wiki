@@ -1,6 +1,6 @@
-# FolderFile
+# FolderFileWin
 ```java
-FolderFile - Folder with java.io.File files from raw files from Windows.
+FolderFileWin - Folder with java.io.File files from raw files from Windows.
 ```
 
 ## Constructors
