@@ -1,11 +1,11 @@
-# FindFilesByFolderNameRegex
+# SearchFilesByFolderNameRegex
 ```java
-FindFilesByFolderNameRegex<T> - find files belonging to a folder by its name.
+SearchFilesByFolderNameRegex<T> - search files belonging to a folder by its name.
 ```
 
 ## Constructors
 ```java
-public FindFilesByFolderNameRegex(Folder<T> folder, boolean isFullName)
+public SearchFilesByFolderNameRegex(Folder<T> folder, boolean isFullName)
 
 
 Folder<T> folder - folder to search in;
@@ -13,7 +13,7 @@ boolean isFullName - is the search for the full folder name or not? (default tru
 ```
 
 ```java
-public FindFilesByFolderNameRegex(Folder<T> folder)
+public SearchFilesByFolderNameRegex(Folder<T> folder)
 
 
 Folder<T> folder - folder to search in.
@@ -50,8 +50,8 @@ Folder<String> folder = new FolderPure<>(
                 "/child1/child2_1",
                 child2_1))
         );
-Find<List<String>, String> find = new FindFilesByFolderNameRegex<>(folder);
-List<String> files = find.answer("^/child2.*$");
+Search<List<String>, String> search = new SearchFilesByFolderNameRegex<>(folder);
+List<String> files = search.answer("^/child2.*$");
 files.forEach(System.out::println);
 ```
 
@@ -65,4 +65,4 @@ child2_1.png
 ```
 
 ## Links
-[Find](https://github.com/ViiSE/papka/wiki/Find) - implementable interface.
+[Search](https://github.com/ViiSE/papka/wiki/Search) - implementable interface.
