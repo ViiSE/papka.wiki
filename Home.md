@@ -1,5 +1,13 @@
 # Welcome to the Papka wiki!
-Papka is object-oriented library for working with file tree. It can be useful, for example, when using JavaFX (TreeView), or when processing a list of files coming from outside. Papka allows you to work with files and folders like java-object, with supported searching and filtering.
+Papka is object-oriented library for working with file tree. It can be useful, for example, when using `JavaFX` ([`TreeView`](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/TreeView.html)), or when processing a list of files coming from outside. Papka allows you to work with files and folders like java-object, with supported searching and filtering.
+
+Papka can work with Unix like and Windows filesystems. In this case, the file object becomes an instance of [`java.io.File`](https://docs.oracle.com/javase/8/docs/api/java/io/File.html). If you working on Windows, you can choose raw files style - Unix like style or Windows style. For example, file `/home/papka/file1.txt` after processing will look like this: `File("C:\\home\\papka\\file1.txt")` (see [`FolderFileWin`](https://github.com/viise/papka/wiki/FolderFileWin)).
+
+Using a Papka, you can search files and folders. The [`search`](https://github.com/viise/papka/tree/master/src/main/java/ru/viise/papka/search) package is responsible for this. The main interface is [`Search`](https://github.com/viise/papka/wiki/Search). You can search by extensions, search by beginning of file name, search by contains, search files and folders in filesystem by different criteria, and so on. 
+
+Using a [`system`](https://github.com/viise/papka/tree/master/src/main/java/ru/viise/papka/system) package you can define operating system (OS) using [`OsRepository`](https://github.com/viise/papka/wiki/OsRepository) interface. You can use [`Separator`](https://github.com/viise/papka/wiki/Separator) to get the files and folders separator of different OS.
+
+[`Directory`](https://github.com/viise/papka/wiki/Directory) interface will allow you to get the directory names you need. At the moment `Directory` has two implementations - [`CurrentDirectory`](https://github.com/viise/papka/wiki/CurrentDirectory), lets you get the current directory where the program is executing, and [`ExampleDirectory`](https://github.com/viise/papka/wiki/ExampleDirectory) - Papka's root directory for tests.
 
 ## Content
 * [Home](https://github.com/viise/papka/wiki/Home)
@@ -42,10 +50,10 @@ Papka is object-oriented library for working with file tree. It can be useful, f
   * [SearchFilesByRegex](https://github.com/viise/papka/wiki/SearchFilesByRegex)
   * [SearchFilesByShortNameRegex](https://github.com/viise/papka/wiki/SearchFilesByShortNameRegex)
   * [SearchFilesInSystem](https://github.com/viise/papka/wiki/SearchFilesInSystem)
-* [FindFolder](https://github.com/viise/papka/wiki/FindFolder)
-  * [FindFolderByFullName](https://github.com/viise/papka/wiki/FindFolderByFullName)
-  * [FindFolderByShortName](https://github.com/viise/papka/wiki/FindFolderByShortName)
-  * [FindFolderChildByShortName](https://github.com/viise/papka/wiki/FindFolderChildByShortName)
+* [SearchFolder](https://github.com/viise/papka/wiki/SearchFolder)
+  * [SearchFolderByFullName](https://github.com/viise/papka/wiki/SearchFolderByFullName)
+  * [SearchFolderByShortName](https://github.com/viise/papka/wiki/SearchFolderByShortName)
+  * [SearchFolderChildByShortName](https://github.com/viise/papka/wiki/SearchFolderChildByShortName)
 * [FindFolders](https://github.com/viise/papka/wiki/FindFolders)
   * [FindFoldersByRegex](https://github.com/viise/papka/wiki/FindFoldersByRegex)
 * Exceptions
