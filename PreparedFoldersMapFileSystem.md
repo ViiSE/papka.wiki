@@ -37,17 +37,18 @@ mapFile.forEach((fullFolderName, prFolder) -> {
 
 ```
 Output:
-
 /
+
+/home
     file1.txt
     file2.txt
     root1.txt
     root2.txt
     root3.txt
-/folder1
+/home/folder1
     file1.txt
     file2.txt
-/folder2
+/home/folder2
     file1.txt
 ```
 
