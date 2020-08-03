@@ -24,9 +24,6 @@ T answer(V query) throws NotFoundException - return search result.
 <a href="https://github.com/viise/papka/wiki/SearchDuplicatesByList">SearchDuplicatesByList<T></a> - search duplicates from list of files.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/SearchDuplicatesByList">SearchDuplicatesByList<T></a> - search duplicates from list of files.
-</pre>
-<pre>
 <a href="https://github.com/viise/papka/wiki/SearchFilesByFolderNameInSystem">SearchFilesByFolderNameInSystem</a> - search files in filesystem by folder name.
 </pre>
 <pre>
