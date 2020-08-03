@@ -29,7 +29,10 @@ Map<String, Folder<String>> mapFolder = prepFolders.preparation();
 mapFolder.forEach((fullFolderName, folder) -> {
         System.out.println(fullFolderName); 
         prepFiles.forEach(folder ->
-            folder.files().forEach(file -> System.out.println("\t" + file))));
+            folder.files().forEach(file -> System.out.println("\t" + file))
+        );
+    }
+);
 ```
 
 ```
