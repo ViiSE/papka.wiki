@@ -35,7 +35,8 @@ and value is the folder with files.
 <a href="https://github.com/viise/papka/wiki/PreparedFoldersMapRaw">PreparedFoldersMapRaw</a> - Prepares raw data to map [key, value]: [folder name, list of files of this folder].
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/PreparedFoldersMapText">PreparedFoldersMapText</a> - Prepares raw data to map [key, value]: [folder name, instance of Folder with list of files of this folder].
+<a href="https://github.com/viise/papka/wiki/PreparedFoldersMapText">PreparedFoldersMapText</a> - Prepares raw data to map [key, value]: [folder name, instance of Folder with list 
+of files of this folder].
 </pre>
 
 ## Description
