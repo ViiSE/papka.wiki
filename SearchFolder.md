@@ -12,13 +12,13 @@ Folder<T> answer(V query) throws NotFoundException - returns the found folder.
 
 ## Implementations
 <pre>
-<a href="https://github.com/viise/papka/SearchFolderByFullName">SearchFolderByFullName<T></a> - find folder by full folder name.
+<a href="https://github.com/viise/papka/SearchFolderByFullName">SearchFolderByFullName&lt;T&gt;</a> - find folder by full folder name.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/SearchFolderByShortName">SearchFolderByShortName<T></a> - find folder by full folder name.
+<a href="https://github.com/viise/papka/SearchFolderByShortName">SearchFolderByShortName&lt;T&gt;</a> - find folder by full folder name.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/SearchFolderChildByShortName">SearchFolderChildByShortName<T></a> - find folder among children.
+<a href="https://github.com/viise/papka/SearchFolderChildByShortName">SearchFolderChildByShortName&lt;T&gt;</a> - find folder among children.
 </pre>
 <pre>
 <a href="https://github.com/viise/papka/SearchFolderInSystem">SearchFolderInSystem</a> - search folder by name in system.
