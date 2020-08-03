@@ -1,6 +1,6 @@
-# FindDuplicatesByList
+# SearchDuplicatesByList
 ```java
-FindDuplicatesByList<T> - find duplicates from list of files.
+SearchDuplicatesByList<T> - search duplicates from list of files.
 ```
 
 ## Constructors
@@ -16,7 +16,9 @@ List<String> filesWithDuplicates = new ArrayList<String>() {{
     add("/music/opus/opus111.mp3");
 }};
 
-List<String> files = find.answer(list);
+Search<List<String>, List<String> search = new SearchDuplicatesByList<>();
+
+List<String> files = search.answer(list);
 files.forEach(System.out::println);
 ```
 
@@ -27,4 +29,4 @@ Output:
 ```
 
 ## Links
-[Find](https://github.com/ViiSE/papka/wiki/Find) - implementable interface.
+[Search](https://github.com/ViiSE/papka/wiki/search) - implementable interface.
