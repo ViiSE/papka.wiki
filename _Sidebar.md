@@ -51,5 +51,8 @@
 * [Os](https://github.com/viise/papka/wiki/Os)
   * [OsUnixLike](https://github.com/viise/papka/wiki/OsUnixLike)
   * [OsWindows](https://github.com/viise/papka/wiki/OsWindows)
+* [Separator](https://github.com/viise/papka/wiki/Separator)
+  * [SeparatorUnix](https://github.com/viise/papka/wiki/SeparatorUnix)
+  * [SeparatorWin](https://github.com/viise/papka/wiki/SeparatorWin)
 * Exceptions
   * [NotFoundException](https://github.com/viise/papka/wiki/NotFoundException)
