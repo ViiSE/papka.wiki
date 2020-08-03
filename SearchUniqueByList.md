@@ -1,6 +1,6 @@
-# FindUniqueByList
+# SearchUniqueByList
 ```java
-FindUniqueByList<T> - find unique from list of files.
+SearchUniqueByList<T> - search unique from list of files.
 ```
 
 ## Constructors
@@ -10,13 +10,15 @@ No constructors.
 
 ## Example
 ```java
+Search<List<String>, List<String>> search = new SearchUniqueByList<>();
+
 List<String> filesWithDuplicates = new ArrayList<String>() {{
     add("/music/opus/opus111.mp3");
     add("/music/opus/opus109.mp3");
     add("/music/opus/opus111.mp3");
 }};
 
-List<String> files = find.answer(list);
+List<String> files = search.answer(list);
 files.forEach(System.out::println);
 ```
 
@@ -27,4 +29,4 @@ Output:
 ```
 
 ## Links
-[Find](https://github.com/ViiSE/papka/wiki/Find) - implementable interface.
+[Search](https://github.com/ViiSE/papka/wiki/Search) - implementable interface.
