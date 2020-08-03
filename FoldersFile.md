@@ -15,7 +15,7 @@ List<T> folders(V file) - return list of file folders.
 <a href="https://github.com/viise/papka/wiki/FoldersFileName">FoldersFileName</a> - implementation which return list of folders name from full filename.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/FoldersFileNameWin">FoldersFileNameWin</a> - implementation which return list of folders name from full filename of Windows.
+<a href="https://github.com/viise/papka/wiki/FoldersFileNameWin">FoldersFileNameWin</a> - implementation which return list of folders name from full filename from Windows.
 </pre>
 
 ## Description
