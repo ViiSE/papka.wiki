@@ -1,25 +1,25 @@
-# FolderRawText
+# FolderText
 ```java
-FolderRawText - implementation to create a folder from a raw list of files (raw full filename list).
+FolderText - implementation to create a folder from a raw list of files (raw full filename list).
 ```
 
 ## Constructors
 ```java
-public FolderRawText(List<String> rawFiles)
+public FolderText(List<String> rawFiles)
 
 
 List<String> rawFiles - list of full file names.
 ```
 
 ```java
-public FolderRawText(String... rawFiles)
+public FolderText(String... rawFiles)
 
 
 String... rawFiles - save varargs of full file names.
 ```
 
 ```java
-public FolderRawText(Name name, String... rawFiles)
+public FolderText(Name name, String... rawFiles)
 
 
 Name name - folder name (default NameFolderRoot);
@@ -27,7 +27,7 @@ String... rawFiles - save varargs full file names.
 ```
 
 ```java
-public FolderRawText(Name name, List<String> rawFiles)
+public FolderText(Name name, List<String> rawFiles)
 
 
 Name name - folder name (default NameFolderRoot);
@@ -35,7 +35,7 @@ List<String> rawFiles - list of full file names.
 ```
 
 ```java
-public FolderRawText(Name name, TreeFolder<String> trFolder)
+public FolderText(Name name, TreeFolder<String> trFolder)
 
 
 Name name - folder name (default NameFolderRoot);
@@ -44,7 +44,7 @@ TreeFolder<String> trFolder - for building tree folder from full file names (def
 
 ## Example
 ```java
-Folder<String> folders = new FolderRawText(
+Folder<String> folders = new FolderText(
                 "/root124",
                 "/root1.png",
                 "/root2.png",
