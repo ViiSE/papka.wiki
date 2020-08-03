@@ -12,22 +12,22 @@ T answer(V query) throws NotFoundException - return search result.
 
 ## Implementations
 <pre>
-<a href="https://github.com/viise/papka/wiki/SearchByContains">SearchByContains<T></a> - search by contains.
+<a href="https://github.com/viise/papka/wiki/SearchByContains">SearchByContains&lt;T&gt;</a> - search by contains.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/SearchByExt">SearchByExt<T></a> - search by extensions.
+<a href="https://github.com/viise/papka/wiki/SearchByExt">SearchByExt&lt;T&gt;</a> - search by extensions.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/SearchByStartWith">SearchByStartWith<T></a> - search by start with.
+<a href="https://github.com/viise/papka/wiki/SearchByStartWith">SearchByStartWith&lt;T&gt;</a> - search by start with.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/SearchDuplicatesByList">SearchDuplicatesByList<T></a> - search duplicates from list of files.
+<a href="https://github.com/viise/papka/wiki/SearchDuplicatesByList">SearchDuplicatesByList&lt;T&gt;</a> - search duplicates from list of files.
 </pre>
 <pre>
 <a href="https://github.com/viise/papka/wiki/SearchFilesByFolderNameInSystem">SearchFilesByFolderNameInSystem</a> - search files in filesystem by folder name.
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/SearchFilesByFolderNameRegex">SearchFilesByFolderNameRegex<T></a> - search files by folder name.
+<a href="https://github.com/viise/papka/wiki/SearchFilesByFolderNameRegex">SearchFilesByFolderNameRegex&lt;T&gt;</a> - search files by folder name.
 </pre>
 <pre>
 <a href="https://github.com/viise/papka/wiki/SearchFilesByFullNameRegex">SearchFilesByFullNameRegex</a> - search files by full name.
