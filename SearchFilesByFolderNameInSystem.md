@@ -22,7 +22,7 @@ files.add("/home/doc2/file1.txt");
 files.add("/home/doc2/file2.pdf");
 files.add("/home/doc3/file1.mp3");
 
-String beginWith = "/home/doc1/");
+String beginWith = "/home/doc1/";
 Search<List<File>, String> search = new SearchFilesByFolderNameInSystem<>(beginWith);
 List<File> files = search.answer(".*");
 files.forEach(file -> System.out.println(file.getName()));
