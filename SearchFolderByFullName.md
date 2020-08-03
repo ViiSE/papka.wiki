@@ -1,11 +1,11 @@
-# FindFolderByFullName
+# SearchFolderByFullName
 ```java
-FindFolderByFullName<T> - find folder by full folder name.
+SearchFolderByFullName<T> - search folder by full folder name.
 ```
 
 ## Constructors
 ```java
-public FindFolderByFullName(Folder<T> folder)
+public SearchFolderByFullName(Folder<T> folder)
 
 
 Folder<T> folder - folder to search in.
@@ -43,8 +43,8 @@ Folder<String> root = new FolderPure<>(
                 new FolderPure<>(
                         "/child2/child21",
                         child21Files)));
-FindFolder<String, String> find = new FindFolderByFullName<>(root);
-Folder<String> folder = find.answer("/child2/child21");
+SearchFolder<String, String> search = new SearchFolderByFullName<>(root);
+Folder<String> folder = search.answer("/child2/child21");
 System.out.println(folder.fullName());
 System.out.println(folder.shortName());
 folder.files().forEach(file -> System.out.println("\t" + file));
@@ -60,4 +60,4 @@ child21
 ```
 
 ## Links
-[FindFolder](https://github.com/ViiSE/papka/wiki/FindFolder) - implementable interface.
+[SearchFolder](https://github.com/ViiSE/papka/wiki/SearchFolder) - implementable interface.
