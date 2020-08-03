@@ -19,11 +19,17 @@ void travel(Consumer<? super Folder<T>> folder) - traversal of the file tree, st
 FolderPure<T> - main implementation.
 ```
 ```java
-FolderRawText - implementation to create a folder from a raw list of files (raw full filename list).
+FolderText - implementation to create a folder from a raw list of files (raw full filename list).
+```
+```java
+FolderFile - implementation to create a folder with java.io.File files from a raw list of files from unix-like system (raw full filename list).
+```
+```java
+FolderFileWin - implementation to create a folder with java.io.File files from a raw list of files from Windows (raw full filename list).
 ```
 ## Description
 Folder contains files and children. Children is another Folder, which can be obtained with `children()` method from `Node` interface, or can be reached with `travel()` method.
 
-Files in Folder interface is generic type. For example, implementation [`FolderRawText`](https://github.com/viise/papka/FolderRawText) has type String for files, i.e. files in FolderRawText is a short filename.
+Files in Folder interface is generic type. For example, implementation [`FolderText`](https://github.com/viise/papka/FolderText) has type String for files, i.e. files in FolderText is a short filename.
 
 Folder extends interface [`Node<T>`](https://github.com/viise/papka/Node) and [`Name`](https://github.com/viise/papka/Name).
