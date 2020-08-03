@@ -133,20 +133,25 @@ Output:
 Full Name: /
 Short Name: /
 Files:
+Children:
+    C:
+Full Name: /\C:
+Short Name: C:
+Files:
     root1.txt
     root2.txt,
     root3
 Children:
     music
 
-Full Name: /music
+Full Name: /\C:\music
 Short Name: music
 Files:
     audio1.mp3
     audio2.mp3
 Children:
     opus
-Full Name: /music/opus
+Full Name: /\C:\music\opus
 Short Name: opus
 Files:
     02.flac
