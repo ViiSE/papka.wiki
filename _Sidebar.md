@@ -38,7 +38,7 @@
   * [SearchFilesByRegex](https://github.com/viise/papka/wiki/SearchFilesByRegex)
   * [SearchFilesByShortNameRegex](https://github.com/viise/papka/wiki/SearchFilesByShortNameRegex)
   * [SearchFilesInSystem](https://github.com/viise/papka/wiki/SearchFilesInSystem)
-* [FindFolder](https://github.com/viise/papka/wiki/FindFolder)
+* [SearchFolder](https://github.com/viise/papka/wiki/SearchFolder)
   * [FindFolderByFullName](https://github.com/viise/papka/wiki/FindFolderByFullName)
   * [FindFolderByShortName](https://github.com/viise/papka/wiki/FindFolderByShortName)
   * [FindFolderChildByShortName](https://github.com/viise/papka/wiki/FindFolderChildByShortName)
