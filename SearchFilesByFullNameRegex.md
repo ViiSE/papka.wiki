@@ -1,6 +1,6 @@
 # SearchFilesByFullNameRegex
 ```java
-SearchFilesByFullNameRegex - search files in filesystem by full name.
+SearchFilesByFullNameRegex - search files in folder by file full name.
 ```
 
 ## Constructors
