@@ -19,9 +19,14 @@ String shortName() - return short name.
 NameFolderRoot - implementation for root name folder.
 ```
 ```java
+NameFoldersPath - implementation for folder path from folder names.
+```
+```java
 NamePure - implementation for filename with clearing bad chars.
 ```
-
+```java
+NameSystemDriveWin - implementation for name of Windows system drive.
+```
 ## Extends
 ```java
 Folder<T> - interface of folder.
