@@ -44,7 +44,9 @@ PreparedFolders<Map<String, List<File>>> prepFolders = new PreparedFoldersMapFil
 Map<String, List<File>> mapFile = prepFolders.preparation();
 mapFile.forEach((fullFolderName, prepFiles) -> {
         System.out.println(fullFolderName); 
-        prepFiles.forEach(file -> System.out.println("\t" + file.getName()))));
+        prepFiles.forEach(file -> System.out.println("\t" + file.getName()));
+    }
+);
 ```
 
 ```
