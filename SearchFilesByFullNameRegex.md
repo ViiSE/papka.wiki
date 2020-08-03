@@ -26,8 +26,6 @@ files.add("/home/doc1/doc1_file2.pdf");
 files.add("/home/doc1/folder1/folder1_file1.png");
 files.add("/home/doc1/folder2/folder2_file1.pdf");
 files.add("/home/doc2/file1.txt");
-files.add("/home/doc2/file2.pdf");
-files.add("/home/doc3/file1.mp3");
 
 Folder<File> folder = new FolderFile(
         "/home/file1.txt",
