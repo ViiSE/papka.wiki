@@ -15,18 +15,19 @@ String shortName() - return short name.
 ```
 
 ## Implementations
-```java
-NameFolderRoot - implementation for root name folder.
-```
-```java
-NameFoldersPath - implementation for folder path from folder names.
-```
-```java
-NamePure - implementation for filename with clearing bad chars.
-```
-```java
-NameSystemDriveWin - implementation for name of Windows system drive.
-```
+<pre>
+<a href="https://github.com/viise/papka/wiki/NameFolderRoot">NameFolderRoot</a> - implementation for root name folder.
+</pre>
+<pre>
+<a href="https://github.com/viise/papka/wiki/NameFoldersPath">NameFoldersPath</a> - implementation for folder path from folder names.
+</pre>
+<pre>
+<a href="https://github.com/viise/papka/wiki/NamePure">NamePure</a> - implementation for filename with clearing bad chars.
+</pre>
+<pre>
+<a href="https://github.com/viise/papka/wiki/NameSystemDriveWin">NameSystemDriveWin</a> - implementation for name of Windows system drive.
+</pre>
+
 ## Extends
 ```java
 Folder<T> - interface of folder.
