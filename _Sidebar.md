@@ -45,5 +45,8 @@
   * [SearchFolderInSystem](https://github.com/viise/papka/wiki/SearchFolderInSystem)
 * [SearchFolders](https://github.com/viise/papka/wiki/SearchFolders)
   * [SearchFoldersByRegex](https://github.com/viise/papka/wiki/SearchFoldersByRegex)
+* [Directory](https://github.com/viise/papka/wiki/Directory)
+  * [CurrentDirectory](https://github.com/viise/papka/wiki/CurrentDirectory)
+  * [ExampleDirectory](https://github.com/viise/papka/wiki/ExampleDirectory)
 * Exceptions
   * [NotFoundException](https://github.com/viise/papka/wiki/NotFoundException)
