@@ -22,12 +22,12 @@ void travel(Consumer<? super Folder<T>> folder) - traversal of the file tree, st
 <a href="https://github.com/viise/papka/wiki/FolderText">FolderText</a> - implementation to create a folder from a raw list of files (raw full filename list).
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/FolderFile">FolderFile</a> - implementation to create a folder with java.io.File files from a 
-raw list of files from unix-like system (raw full filename list).
+<a href="https://github.com/viise/papka/wiki/FolderFile">FolderFile</a> - implementation to create a folder with java.io.File files from a raw list of files 
+from unix-like system (raw full filename list).
 </pre>
 <pre>
-<a href="https://github.com/viise/papka/wiki/FolderFileWin">FolderFileWin</a> - implementation to create a folder with java.io.File files 
-from a raw list of files from Windows (raw full filename list).
+<a href="https://github.com/viise/papka/wiki/FolderFileWin">FolderFileWin</a> - implementation to create a folder with java.io.File files from a raw list of files 
+from Windows (raw full filename list).
 </pre>
 ## Description
 Folder contains files and children. Children is another Folder, which can be obtained with `children()` method from `Node` interface, or can be reached with `travel()` method.
