@@ -30,7 +30,7 @@ Search<Folder<File>, String> search = new SearchFolderInSystem(beginWith);
 Folder<File> root = new SearchByContains(search).answer("doc1");
 root.traver(folder -> {
         System.out.println(folder.fullName());
-        folder.files().forEach(file -> System.out.println(file.getName()));
+        folder.files().forEach(file -> System.out.println("\t" + file.getName()));
 });
 ```
 
@@ -41,7 +41,6 @@ Output:
 doc1
     file1.txt
     file2.txt
-    file3.txt
 ```
 
 ## Links
