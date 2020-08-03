@@ -54,6 +54,7 @@ Using a [`system`](https://github.com/viise/papka/tree/master/src/main/java/ru/v
   * [SearchFolderByFullName](https://github.com/viise/papka/wiki/SearchFolderByFullName)
   * [SearchFolderByShortName](https://github.com/viise/papka/wiki/SearchFolderByShortName)
   * [SearchFolderChildByShortName](https://github.com/viise/papka/wiki/SearchFolderChildByShortName)
+  * [SearchFolderInSystem](https://github.com/viise/papka/wiki/SearchFolderInSystem)
 * [FindFolders](https://github.com/viise/papka/wiki/FindFolders)
   * [FindFoldersByRegex](https://github.com/viise/papka/wiki/FindFoldersByRegex)
 * Exceptions
