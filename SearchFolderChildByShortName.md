@@ -1,11 +1,11 @@
-# FindFolderChildByShortName
+# SearchFolderChildByShortName
 ```java
-FindFolderChildByShortName<T> - find folder among children.
+SearchFolderChildByShortName<T> - search folder among children.
 ```
 
 ## Constructors
 ```java
-public FindFolderChildByShortName(List<Folder<T>> children)
+public SearchFolderChildByShortName(List<Folder<T>> children)
 
 
 List<Folder<T>> children - list of children to search in.
@@ -35,8 +35,8 @@ Folder<String> root = new FolderPure<>(
                 "/child2",
                 child2Files));
 
-FindFolder<String, String> find = new FindFolderChildByShortName<>(root.children());
-Folder<String> folder = find.answer("child2");
+SearchFolder<String, String> search = new SearchFolderChildByShortName<>(root.children());
+Folder<String> folder = search.answer("child2");
 System.out.println(folder.fullName());
 System.out.println(folder.shortName());
 folder.files().forEach(file -> System.out.println("\t" + file));
@@ -52,4 +52,4 @@ child2
 ```
 
 ## Links
-[FindFolder](https://github.com/ViiSE/papka/wiki/FindFolder) - implementable interface.
+[SearchFolder](https://github.com/ViiSE/papka/wiki/SearchFolder) - implementable interface.
