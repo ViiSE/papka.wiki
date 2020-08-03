@@ -1,14 +1,14 @@
-# FindByStartWith
+# SearchByStartWith
 ```java
-FindByStartWith<T> - find by start with.
+SearchByStartWith<T> - search by start with.
 ```
 
 ## Constructors
 ```java
-public FindByExt(Find<T, String> find)
+public SearchByStartWith(Find<T, String> search)
 
 
-Find<T, String> find - find by files.
+Search<T, String> search - search by files.
 ```
 
 ## Example
@@ -24,9 +24,9 @@ Folder<String> root = new FolderPure<>(
         new NameFolderRoot(),
         rootFiles);
 
-find = new FindByStartWith<>(
-        new FindFilesByRegex(root, false));
-List<String> files = find.answer("root1");
+Search<List<String>, String> search = new SearchByStartWith<>(
+        new SearchFilesByRegex(root, false));
+List<String> files = search.answer("root1");
 files.forEach(System.out::println);
 ```
 
@@ -38,4 +38,4 @@ root12.txt
 ```
 
 ## Links
-[Find](https://github.com/ViiSE/papka/wiki/Find) - implementable interface.
+[Search](https://github.com/ViiSE/papka/wiki/Search) - implementable interface.
