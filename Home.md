@@ -60,5 +60,8 @@ Using a [`system`](https://github.com/viise/papka/tree/master/src/main/java/ru/v
 * [Directory](https://github.com/viise/papka/wiki/Directory)
   * [CurrentDirectory](https://github.com/viise/papka/wiki/CurrentDirectory)
   * [ExampleDirectory](https://github.com/viise/papka/wiki/ExampleDirectory)
+* [Os](https://github.com/viise/papka/wiki/Os)
+  * [OsUnixLike](https://github.com/viise/papka/wiki/OsUnixLike)
+  * [OsWindows](https://github.com/viise/papka/wiki/OsWindows)
 * Exceptions
   * [NotFoundException](https://github.com/viise/papka/wiki/NotFoundException)
