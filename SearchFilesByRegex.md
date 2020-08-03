@@ -1,11 +1,11 @@
-# FindFilesByRegex
+# SearchFilesByRegex
 ```java
-FindFilesByRegex - find raw files in folder by regex.
+SearchFilesByRegex - search raw files in folder by regex.
 ```
 
 ## Constructors
 ```java
-public FindFilesByRegex(Folder<T> folder, boolean includeChildren)
+public SearchFilesByRegex(Folder<T> folder, boolean includeChildren)
 
 
 Folder<T> folder - folder to search in;
@@ -13,7 +13,7 @@ boolean includeChildren - to do a full depth-first search, include all children?
 ```
 
 ```java
-public FindFilesByRegex(Folder<T> folder)
+public SearchFilesByRegex(Folder<T> folder)
 
 
 Folder<T> folder - folder to search in.
@@ -53,8 +53,8 @@ Folder<String> folder = new FolderPure<>(
                 child2_1))
         );
 
-Find<List<String>, String> find = new FindFilesByRegex(root);
-List<String> files = find.answer("^child.*$");
+Search<List<String>, String> search = new SearchFilesByRegex(root);
+List<String> files = search.answer("^child.*$");
 files.forEach(System.out::println);
 ```
 
@@ -66,4 +66,4 @@ childRoot2.pdf
 ```
 
 ## Links
-[Find](https://github.com/ViiSE/papka/wiki/Find) - implementable interface.
+[Search](https://github.com/ViiSE/papka/wiki/Search) - implementable interface.
