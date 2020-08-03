@@ -24,9 +24,10 @@ System.out.println("FoldersFile: " + os.foldersFile().getClass().getSimpleName()
 Output:
 Root: /
 Separator:
+    Pure: /
     Char: /
     Regex: /
-    Mirror: OsWindows
+    Mirror: SeparatorWin
 FoldersFile: FoldersFileName
 ```
 
