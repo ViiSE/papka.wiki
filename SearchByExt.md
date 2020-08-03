@@ -1,14 +1,14 @@
-# FindByExt
+# SearchByExt
 ```java
-FindByExt<T> - find by file extension.
+SearchByExt<T> - search by file extension.
 ```
 
 ## Constructors
 ```java
-public FindByExt(Find<T, String> find)
+public SearchByExt(Search<T, String> search)
 
 
-Find<T, String> find - find by files.
+Search<T, String> find - search by files.
 ```
 
 ## Example
@@ -24,9 +24,9 @@ Folder<String> root = new FolderPure<>(
         new NameFolderRoot(),
         rootFiles);
 
-find = new FindByExt<>(
-        new FindFilesByRegex(root, false));
-List<String> files = find.answer(".txt");
+Search<List<String>, String> search = new SearchByExt<>(
+        new SearchFilesByRegex(root, false));
+List<String> files = search.answer(".txt");
 files.forEach(System.out::println);
 ```
 
@@ -38,4 +38,4 @@ root5.txt
 ```
 
 ## Links
-[Find](https://github.com/ViiSE/papka/wiki/Find) - implementable interface.
+[Search](https://github.com/ViiSE/papka/wiki/Search) - implementable interface.
