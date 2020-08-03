@@ -35,7 +35,9 @@ PreparedFolders<Map<String, List<String>>> prepFolders = new PreparedFoldersMapR
 Map<String, List<String>> mapRaw = prepFolders.preparation();
 mapRaw.forEach((fullFolderName, prepFiles) -> {
         System.out.println(fullFolderName); 
-        prepFiles.forEach(file -> System.out.println("\t" + file))));
+        prepFiles.forEach(file -> System.out.println("\t" + file));
+    }
+);
 ```
 
 ```
